@@ -2,3 +2,4 @@
 
 dfjkdfbkjdbhjkjs
  бляблябля
+резетки кабеля
